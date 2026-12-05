@@ -53,7 +53,11 @@ CursorBeacon is distributed through two channels. **Their features differ slight
   keys do nothing, and neither do held arrow or function keys. If you click, drag or press a shortcut while holding the trigger,
   it stops immediately
 - **No special permissions** — neither Accessibility nor Input Monitoring is needed
-- **Lives in the menu bar** — can start automatically at login
+- **Lives in the menu bar** — can start automatically at login. Right-click (or Control-click)
+  the icon for About, Launch at Login, Short Menu and Quit
+- **Short Menu** (since v1.8.0, off by default) — turn it on and the regular click menu shows
+  only Spotlight, Move to Main Display Center and Trigger Keys; "Quit CursorBeacon" and the
+  other app items stay in the right-click menu
 
 ## Installation
 
@@ -83,7 +87,7 @@ Download the latest `CursorBeacon-<version>.zip` from
    "Trigger Keys" in the menu. With "With Shift" on, hold Shift as well)
 3. Release the key and everything returns to normal
 
-Turn on "Open at Login" from the menu bar icon and you will not have to think about
+Turn on "Launch at Login" from the menu bar icon and you will not have to think about
 starting it again.
 
 ## Uninstalling
